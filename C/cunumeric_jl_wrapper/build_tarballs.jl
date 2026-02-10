@@ -9,7 +9,7 @@ include("make_script.jl")
 name = "cunumeric_jl_wrapper"
 version = v"25.10.2" 
 sources = [
-    GitSource("https://github.com/JuliaLegate/cuNumeric.jl.git","565802447f66384fa14dc594c83290d8510a3e5e"),
+    GitSource("https://github.com/JuliaLegate/cuNumeric.jl.git","faa7cdefb646a881dd8dcd3bbd273e8e46305749"),
 ]
 
 MIN_JULIA_VERSION = v"1.10"
